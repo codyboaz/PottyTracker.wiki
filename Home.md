@@ -36,7 +36,7 @@ A problem we’ll have to deal with that isn’t that big is spam and faulty rev
 This app is the ultimate bathroom tracker. Inside the app itself you will have access to bathrooms locations and user-driven reviews on a map. You will also be able to add a bathroom to the map and set a review for it. To do all these things there will be a home page with buttons that are for finding a bathroom, marking a bathroom, or writing a current review of the bathroom that you are in. If you would like to make a review of the bathroom that you are currently in and it has not been marked it will make you mark it and rate it. Once you are on the map screen, you will be able to select a bathroom that you would like to see the review for by selecting the pin that marks the location of the bathroom. 
 
 ##Product Perspective
-This product is an independent product. It needs the support of Google map’s API and the use of a database to hold all of the entries. The entries may use AWS servers.
+This product is an independent product. It needs the support of Google map’s API and the use of firebase database services to hold all of the entries. 
 
 ##Product Position Statement
 For
