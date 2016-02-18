@@ -72,3 +72,9 @@ As a janitor or restaurant owner, I want to check my bathrooms, so that I can wo
 As a typical user in desperate need, I want quick access to the best bathrooms around.
 As someone with a handicap, I want to find a bathroom with accessibility.
 As an older user, I want a simple design that’s easy to navigate. 
+
+#Design Diagram 
+[Initial Design](https://drive.google.com/a/csumb.edu/file/d/0BwG6gVNbL0z8akVNRXJfdFBTRWs/view?ts=56c4de0a)
+
+#Vision Document
+[Vision Doc](https://docs.google.com/document/d/1SDQZ7DwCf1R7JLg_UBIWzPcLwqhz8NVeE5SCqiBqsGs/edit)
