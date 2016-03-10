@@ -1,3 +1,7 @@
+##Wireframe for PottyTracker
+[Click Here](file:///Users/Cody/Downloads/New%20Mockup%201.png)
+
+
 ## Introduction
 Finding a clean restroom can be a challenge and it shouldn’t have to be. With our app named Potty Tracker you won’t need to. This app enables you are able to find bathrooms near you with star ratings and user reviews of the bathrooms cleanliness. This app will most likely appeal to the younger generation, Yelp users, and will have a slight preference to women.
 
