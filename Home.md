@@ -1,5 +1,5 @@
 ##Wireframe for PottyTracker
-[Click Here](file:///Users/Cody/Downloads/New%20Mockup%201.png)
+[Link to balsamiq](https://mockups-gdrive-bmpr.appspot.com/?state={%22ids%22:[%220BzJI4Molcrhjc0d2dF9hWFFCbDg%22],%22action%22:%22open%22,%22userId%22:%22108363683135292627263%22})
 
 
 ## Introduction
